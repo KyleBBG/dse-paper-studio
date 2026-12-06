@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Paper studio architecture
+- Keep question data and numbering in browser-safe helpers and exam rendering separate from the structured editor, so both document views share one editable session.
+- Paginate complete question blocks using measured serif content at A4 width; print the same pages with an unscaled print stylesheet to prevent screen/print divergence.
+- Keep paper drafts in React session state for this frontend-only version; do not imply that drafts survive a refresh.
